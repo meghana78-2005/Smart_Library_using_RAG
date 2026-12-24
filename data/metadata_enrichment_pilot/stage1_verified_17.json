@@ -1,0 +1,558 @@
+{
+  "stage": "Stage 1 - External Bibliographic Verification ONLY",
+  "date": "2026-12-23",
+  "total_books": 17,
+  "protected_assets_modified": false,
+  "note": "Read-only staging file. Existing database metadata is preserved verbatim. Search URLs are exact URLs returned by search_web (Google grounding HTTP redirects; resolve to canonical publisher URLs before any Stage 2 import). No fictional descriptions, ISBNs, editions, publishers, or years were invented.",
+  "summary_counts": {
+    "VERIFIED_HIGH": 7,
+    "PARTIALLY_VERIFIED_NEEDS_REVIEW": 10,
+    "UNVERIFIED": 0
+  },
+  "books": [
+    {
+      "system_book_id": "LIB-BK-0064",
+      "book_id": 64,
+      "verification_status": "VERIFIED_HIGH",
+      "existing_metadata": {
+        "title": "Schaum's Outline of Programming with C",
+        "author": "Byron Gottfried",
+        "publisher": "McGraw-Hill",
+        "catalog_edition": null,
+        "catalog_year": "1996",
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Schaum's Outline of Theory and Problems of Programming with C",
+        "author": "Byron S. Gottfried",
+        "publisher": "McGraw-Hill",
+        "catalog_edition": "2nd Edition",
+        "catalog_year": "1996",
+        "isbn_10": "0070240353",
+        "isbn_13": "9780070240353",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified (no verbatim official publisher page synopsis retrieved)"
+      },
+      "source_domains": ["bcebakhtiyarpur.ac.in", "shantibooks.in", "bookswagon.com"],
+      "field_sources": {
+        "title_author_edition_year_publisher_isbn10": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETj20ho5VbnJoW8P3UpUBjcvsQWeiDwc_4cFqrBN8icQF3Xrq_ngNdxz5WB8W3KoQxBXKPM9CDwiDuWQ4akJ1arUk3qxk7dCwNkZEeWeAeRSLh8VQPLIcrRRZTU-vcfaQwN0w6_WMBgliWdiXW1X5Ney2GrlgpuocfXk1banGqscIN5d4=",
+        "isbn13_and_details": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhlMePrkHViB3N3Cc8rPeM9Kw9EDlTr7WQOBxJpLlWHfi_EJKVfKVvDtnfk10fjaaAyXMkyF5PP0NgwHhZ0iW8FxEJlIgHwAB_0hPbz_5QXA-9Tpf1V-18qoM0SWvIKsdeGmDknU41xh3lzbLbUZEYdiIMvCCHGpe-pWSgk4n-nU0EvU="
+      },
+      "uncertainty_and_conflict_notes": "Edition (2nd), year (1996), publisher (McGraw-Hill), and ISBN-10/13 checksum-valid match existing DB. Direct mheducation.com product page was not returned; verified via academic catalog (bcebakhtiyarpur.ac.in) and bibliographic/bookseller listings."
+    },
+    {
+      "system_book_id": "LIB-BK-0026",
+      "book_id": 26,
+      "verification_status": "VERIFIED_HIGH",
+      "existing_metadata": {
+        "title": "Introduction to Colloids and Surface Chemistry",
+        "author": "D. J. Shaw",
+        "publisher": "Butterworth-Heinemann",
+        "catalog_edition": null,
+        "catalog_year": "1992",
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Introduction to Colloid and Surface Chemistry",
+        "author": "Duncan J. Shaw",
+        "publisher": "Butterworth-Heinemann (Elsevier Science)",
+        "catalog_edition": "4th Edition",
+        "catalog_year": "1992",
+        "isbn_10": "0750611820",
+        "isbn_13": "9780750611824",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified (summary retrieved; exact verbatim publisher synopsis not extracted directly)"
+      },
+      "source_domains": ["elsevier.com", "blackwells.co.uk", "google.com"],
+      "field_sources": {
+        "official_publisher_elsevier": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJdw-eIiw9Uz4XETp4jALxhJALS3djTTs20uB3XUreELHb8MufZiE-OcWK-HEQRnHn2CTbY_bIAiN_vuFRjolPsAXFU0rrz7uZxiK_Gp4Qn73jnNN38jh2dphzDlS788lK4GwtXJQDXNiUCduPnvPQ2NB6qEVhrrMBDyZPx6bsQQRVEqDg4teX51-6xiGJotGYy8zib5qLYqxD",
+        "isbn_and_publication_date": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECTzTruMlyMq9zh9DCpv6NkfNKW7ynwuWQMQIdII3OPPbqxaRrOKjb2Qu6jyz9ail2nQ5JQR5oC5U6ExMtys44efEIFC7W0LXSW72FO18x4vSjJczG0A7VHS4Pvf7Eip3D_kam142ZfoEc8sJytnApr62qkR4ZYW0Rv9vEYQI-goxrZ_dkY68e5_wNovZPM0ZT8V7XtE-JkWaJRvnrrVq9x-6R2V3F5pNH93pk"
+      },
+      "uncertainty_and_conflict_notes": "Official Elsevier page confirms 4th Edition, 1992, Butterworth-Heinemann, ISBN-10/13 checksum-valid. Minor title singular/plural variance: DB has 'Colloids', official title is 'Colloid'."
+    },
+    {
+      "system_book_id": "LIB-BK-0067",
+      "book_id": 67,
+      "verification_status": "PARTIALLY_VERIFIED_NEEDS_REVIEW",
+      "existing_metadata": {
+        "title": "C Programming: A Problem-Solving Approach",
+        "author": "Behrouz A. Forouzan; Richard F. Gilberg; Prasad",
+        "publisher": "Cengage",
+        "catalog_edition": "3rd",
+        "catalog_year": null,
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "C Programming: A Problem-Solving Approach (for JNTU)",
+        "author": "Behrouz A. Forouzan; Richard F. Gilberg; E. V. Prasad",
+        "publisher": "Cengage Learning India",
+        "catalog_edition": "1st Indian Adapted Edition (adapted from 3rd US Ed. of Computer Science: A Structured Programming Approach Using C)",
+        "catalog_year": "2011",
+        "isbn_10": "8131514412",
+        "isbn_13": "9788131514412",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["cengage.co.in", "cengage.com", "sapnaonline.com", "bestbookmart.com"],
+      "field_sources": {
+        "official_cengage_india": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3UnFg9HLu7nGZ7sc68TDRolq36w-c2Rw4kG9iS0ELR3AY3IyMHjHRFZYmRVnyYEy9XlKon77cauvHrZwX7dpQFjpgAgVU7Sxz0qLA7Ii7CyAi-0-RW2JXlR5gcI4FnX-WbE4kBC-_9yi3PIEyEOAjeO1kulyK4VT8G2l55PS1yXucc0KMxf1UDAhFU0dX7-I=",
+        "edition_year_2011": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFshBvL86uh_o_TVEgcVDSFEButIsBmVCxI33qRQeIKRGuFHAzxuuDSO0wIgGdiVLgSMjiYNBFFKwwQ9W8B-8Hiwihbb_hY6K78Sz1PrvU-cCNnJh0f2xFir-ZrxmTkysiTDmYIUC2tDkE3WZkDyN-aIgXLMv5JWBc2Lo7phOTIckcZ6fiofw9KAoQefTieGeKPvdXYOHYIzL2pOg==",
+        "global_3rd_ed_cengage": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-nFItzLUBcmvMO2ouPybhz8Mq9mKkMD9kEeB6vabZ2pDP2xqKI2OZxtTdcbPkSH-GWhWF0kyRyxCYZtdnKyZaRGRu2wbndqW0U0XkPj7Xsz2CSJ0DEOimR1ygW1KUkXyMdnk4WRPCgIJBgeDzZqjheLHuEyrIrgnYzNmsZv-WgvBligS16Z6diBFahwLqqNhhO5LIny4sI69z3-mdhUPq9ysQdjzls5wsUwfG"
+      },
+      "uncertainty_and_conflict_notes": "CONFLICT: Existing DB lists edition as '3rd'. The JNTU-adapted Indian edition with E. V. Prasad (9788131514412, 2011) is listed by booksellers as 1st Edition, adapted from the 3rd US Edition of 'Computer Science: A Structured Programming Approach Using C' (9780534491321). Do not overwrite existing '3rd' until approved."
+    },
+    {
+      "system_book_id": "LIB-BK-0036",
+      "book_id": 36,
+      "verification_status": "PARTIALLY_VERIFIED_NEEDS_REVIEW",
+      "existing_metadata": {
+        "title": "Internal Combustion Engines",
+        "author": "V. Ganesan",
+        "publisher": "Tata McGraw Hill Publications (India) Pvt. Ltd.",
+        "catalog_edition": null,
+        "catalog_year": null,
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Internal Combustion Engines",
+        "author": "V. Ganesan",
+        "publisher": "McGraw Hill Education (India)",
+        "catalog_edition": "Unverified (multiple editions exist: 4th Ed. 2012, 3rd Ed., 2nd Ed.)",
+        "catalog_year": "Unverified (4th Ed. is 2012; syllabus leaves year NULL)",
+        "isbn_10": "Unverified (4th Ed. candidate: 1259006190)",
+        "isbn_13": "Unverified (4th Ed. candidate: 9781259006197)",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["sapnaonline.com", "jainbookdepot.com", "vit.ac.in"],
+      "field_sources": {
+        "4th_edition_isbn13": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_gnCqP_joD-t9uyfQdmscnl9IvjPXFnJRpj5nTb8iuGXrL7dqLyrTp9dMYpAmzZHQqWm8TSWpWwzT14pS80RKgBa8x91wI-I7oUxXvNzKwimcrG5uvcwYqUd3B2X4SGC6nKQMi3Mla65UZqBT4ln-9AdokEVwQ4tRew9NU8oHPMmyJx02YVA7uW3sMRUJ0eEPe55lpc0=",
+        "3rd_edition_catalog": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnYm6FYJ0JLhozQCYKPk7HCVZftfYA3QMu1wkAVUs_dVxCL4eSj0PXdbD4QVrm0uvLrj4UEUhuEOuh8eOIvTOo53x0n4FtJka-GCDtqCb46lSIs8vBdH2BQhmwvhUWfZqq1wweiXUwZUQB_AztXZF2xfT3u5LAsuQhe1ubdlsO6evDamWKxUoal_keDvQy7Bg9waY6l7xaE37B8uOackkuJ6qIPA=="
+      },
+      "uncertainty_and_conflict_notes": "Syllabus row leaves both edition and year NULL. Multiple editions exist under McGraw Hill / Tata McGraw Hill India (2nd Ed: 007462122X, 3rd Ed: 0070494576, 4th Ed 2012: 9781259006197). Exact edition cited by JNTUK R23 cannot be confirmed from the syllabus row alone."
+    },
+    {
+      "system_book_id": "LIB-BK-0037",
+      "book_id": 37,
+      "verification_status": "PARTIALLY_VERIFIED_NEEDS_REVIEW",
+      "existing_metadata": {
+        "title": "A Textbook of Theory of Machines",
+        "author": "S. S. Rattan",
+        "publisher": "Tata McGraw Hill Publications (India) Pvt. Ltd.",
+        "catalog_edition": null,
+        "catalog_year": null,
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Theory of Machines",
+        "author": "S. S. Rattan",
+        "publisher": "McGraw Hill Education (India)",
+        "catalog_edition": "Unverified (multiple editions: 4th Ed. 2019, 3rd Ed., earlier prints)",
+        "catalog_year": "Unverified (4th Ed. is 2019; syllabus leaves year NULL)",
+        "isbn_10": "Unverified (4th Ed. candidate: 9353166284; 3rd Ed.: 007014477X)",
+        "isbn_13": "Unverified (4th Ed. candidate: 9789353166281; 3rd Ed.: 9780070144774)",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["sapnaonline.com", "pragationline.com", "testbook.com"],
+      "field_sources": {
+        "4th_edition_2019": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9bt__CjG_K69qauaLttaaOuOxKUTnJTV4K5AgzabseAhl59Q7oLGxf1tu22S2EjLoGYV1RQRyzxQ5Ybxx4uYH8nnc91IEbHEoURZnnl2PsqVQ9uDDYV9efqza3H0GT8aK1LodD7ITc-ys3vSrfocTjBXDKC3eKymEwhR4PQmRqlEay8J1GxbK_w==",
+        "3rd_edition": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6lr5qGFXvpY6hraOFY8UzUHygvnWjaHtCcuwQBSZFqbLD-1xGsfqv_7oSZffk00UEW9gFGENPS9_bvtBWlAM6md8wlLvBDJ-TC3mMIuc11eSY8J9kYOA5Lq3_POi-qXn1owpSN54S5NdAXKSbw8pnPeNIQOyGI-deMuPiWEtiBjZicrwIjfyWGGnuS772m4cakQ95lcG1F3hrE6zV52QgIL_Bi5zM1yb3N6SujnqkJ3F5Vszcu1JT1txs1L2U_lQ="
+      },
+      "uncertainty_and_conflict_notes": "Syllabus row leaves both edition and year NULL. Multiple editions exist under McGraw Hill / Tata McGraw Hill India (also 9789351343479 appeared in search). Exact prescribed edition is unconfirmed."
+    },
+    {
+      "system_book_id": "LIB-BK-0038",
+      "book_id": 38,
+      "verification_status": "PARTIALLY_VERIFIED_NEEDS_REVIEW",
+      "existing_metadata": {
+        "title": "An Introduction to Mechanical Engineering",
+        "author": "Jonathan Wicker; Kemper Lewis",
+        "publisher": "Cengage Learning India Pvt. Ltd.",
+        "catalog_edition": null,
+        "catalog_year": null,
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "An Introduction to Mechanical Engineering",
+        "author": "Jonathan Wickert; Kemper Lewis",
+        "publisher": "Cengage India",
+        "catalog_edition": "Unverified (candidate: Enhanced 4th SI Edition, 2021; 3rd Ed. also cited in India)",
+        "catalog_year": "Unverified (4th SI Ed. candidate: 2021)",
+        "isbn_10": null,
+        "isbn_13": "Unverified (4th SI Ed. candidate: 9789353507473)",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["abebooks.com", "meripustak.com", "sapnaonline.com", "srmap.edu.in"],
+      "field_sources": {
+        "4th_si_edition_2021": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAGsYuhoPv4FS0ApiHXtbHXc7sjrThlMPS6Yaelk9udOENX4h6Uhr3cRaidE42-JCIjJy0GzuhWCv7udHN-qZMZ0a20O3HaUToiHguHY3jM61eBAY5FCN-fJocFytLJbGQ8TQrAev7lLqe8UbhkoK9Y9MJ3m6oFs8c6oMPa6A4cdeXWVgo1DyoK7cWVVQc6zfcPFvqpdYx1911WZU4",
+        "cengage_india_listing": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-5SoTGO6glFtKasLyfVxNXztPtsntTndubl0C8gMSo7QUywQr59VAxQa7-p6rg3INuUcZuXKMqrmR88HZTQ1JWnNO-oPxn4WquS2uYdMbcijYcHQNyighrd4iv-FNkbpdcOf0wNVGEtcHiKpmfUYXXPzmEjVwJzXmXj5DOyohSq4OM9caIcNLHPDwfMgHoYIUOB4t_g=="
+      },
+      "uncertainty_and_conflict_notes": "AUTHOR SPELLING ISSUE: Existing DB spells author 'Jonathan Wicker'; verified spelling is 'Jonathan Wickert'. Syllabus leaves edition and year NULL; both 3rd and Enhanced 4th SI (2021) editions circulate in India."
+    },
+    {
+      "system_book_id": "LIB-BK-0021",
+      "book_id": 21,
+      "verification_status": "VERIFIED_HIGH",
+      "existing_metadata": {
+        "title": "Engineering Physics",
+        "author": "D. K. Bhattacharya; Poonam Tandon",
+        "publisher": "Oxford Press",
+        "catalog_edition": null,
+        "catalog_year": "2015",
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Engineering Physics",
+        "author": "D. K. Bhattacharya; Poonam Tandon",
+        "publisher": "Oxford University Press",
+        "catalog_edition": "Unverified (1st Edition / edition number not stated in retrieved listings)",
+        "catalog_year": "2015",
+        "isbn_10": "0199452814",
+        "isbn_13": "9780199452811",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["google.com", "sapnaonline.com"],
+      "field_sources": {
+        "google_books_record": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBTqbw9_r85-XglDAJNkoz_Ba19499RRHgN9O_luTDfPCYg4YN69CKQUOx-G1fWi0x8bn51y2PPbzu56Wboj8nH_CG3hMBzJT9bYaIDgif67wQCvtx5NJmptMBrXDHx5rsfuiLwk7xoJ4i4qCSM5baa8Bs6UAgFogMOglXuVWzuulClQ==",
+        "bookseller_listing": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvquITr3ljUjqwbYCEWUhzNbxZVWdHtuIpgJaCnsLNjajQOTuX6EEAYRBISREs01_Wq6kozMbEm0jPhS2dye3lwSW_9uowhbxn0HAjqKVJPMr3DFh_pmIx_0gl2-99yiFSgiGZWgMcWKENWBycgJ4AuQVfFGYTmjyM3MJ2tlebBe4cFJ4pz8ua"
+      },
+      "uncertainty_and_conflict_notes": "Title, authors, publisher (Oxford University Press), year (2015), and ISBN-10/13 match cleanly. Official india.oup.com page was not directly returned; explicit edition number was not stated in retrieved sources."
+    },
+    {
+      "system_book_id": "LIB-BK-0030",
+      "book_id": 30,
+      "verification_status": "VERIFIED_HIGH",
+      "existing_metadata": {
+        "title": "Basic Civil Engineering",
+        "author": "M. S. Palanisamy",
+        "publisher": "Tata McGraw Hill Publications (India) Pvt. Ltd.",
+        "catalog_edition": "4th",
+        "catalog_year": null,
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Basic Civil Engineering",
+        "author": "M. S. Palanichamy",
+        "publisher": "Tata McGraw Hill Education Private Limited",
+        "catalog_edition": "4th Edition",
+        "catalog_year": "2011",
+        "isbn_10": "0070707960",
+        "isbn_13": "9780070707962",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["cutn.ac.in", "abebooks.com", "slideshare.net"],
+      "field_sources": {
+        "university_catalog_cutn": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC3BaHCOzJn9VaMNNFlXTIqspWe0fuN_cMTIDiFeLTL-pXmqCS0TrQKjcJzOXUeTGucN_Sl8lqB5GDfkqva1yOb-zUJHARrXZjgTl5rvmaAddNpPpliDym9T1zl9JYeJo3vt_MWCa9xzj5ICipsPXmDGQwVi7OhBPxtp2Nw3ZUPP1zlCWwtnGDDLsu_79GI6k6AYGZj195bwfdKM=",
+        "isbn_abebooks": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7k5gxW7XWkENpd7LPZT6CsSRGNHwEDe2nOl6wb2V7qMdMiiv23gjw-qJRddLfD5dLz6Lrrvosrh9ajHpjisbBYaVD4itO45zpScW8jHU5AyvEYCawMF3gaCi_WltwRQpera9Q-_ycLrxwvmtXnLi3RoXiqJb8WHFGo7LCa8A0Z843LyW7aGTh1YC0vY-pPcqHhaU="
+      },
+      "uncertainty_and_conflict_notes": "AUTHOR SPELLING VARIANT: Existing DB spells author 'M. S. Palanisamy'; catalog listings spell it 'M. S. Palanichamy'. 4th Edition, 2011, and ISBN-10/13 match Tata McGraw Hill India cleanly."
+    },
+    {
+      "system_book_id": "LIB-BK-0050",
+      "book_id": 50,
+      "verification_status": "VERIFIED_HIGH",
+      "existing_metadata": {
+        "title": "Power System Engineering",
+        "author": "P. V. Gupta; M. L. Soni; U. S. Bhatnagar; A. Chakrabarti",
+        "publisher": "Dhanpat Rai & Co.",
+        "catalog_edition": null,
+        "catalog_year": "2013",
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "A Textbook on Power System Engineering",
+        "author": "A. Chakrabarti; M. L. Soni; P. V. Gupta; U. S. Bhatnagar",
+        "publisher": "Dhanpat Rai & Co.",
+        "catalog_edition": "2nd Edition",
+        "catalog_year": "2013",
+        "isbn_10": "8177000209",
+        "isbn_13": "9788177000207",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["fossee.in", "openlibrary.org", "cst.edu.bt", "scribd.com"],
+      "field_sources": {
+        "fossee_iitb_catalog": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8Ha6WThIVhkkzzLiZX4MFi6theFbt5at8vMryQkStY8MF3EB1-qyO1mCDS4bLv5SnvhGcvum_E7y1lP9Q5Tm2-Dv2qiOKbHC3pdUV8WDiGU6XPu-_swNIgOMdCgWyKETiUWvk",
+        "openlibrary_isbn10": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESysZxa9_sIrNGiW0SGhQL7lFDcvZTqCUVQUEDoPZzyj6QHWS6Js3QA9uGcSd4ZFFpclVS-1BzbHztfTgGtkwrMtSMHi2DZdBTfJbOutrrJKEtrWTzTpYwuE0QtwgCulyNPWVPK-nKUjLZ1Pa6Itww6oazOQBEysrp_MR5UnOt1WQ5UG0qIyQ="
+      },
+      "uncertainty_and_conflict_notes": "All 4 authors, publisher (Dhanpat Rai & Co.), year (2013), and checksum-valid ISBN-10/13 match (author order differs). Dhanpat Rai has no official direct product URL returned; edition '2nd' was cited in a secondary listing (scribd.com) — double-check edition statement before Stage 2."
+    },
+    {
+      "system_book_id": "LIB-BK-0055",
+      "book_id": 55,
+      "verification_status": "PARTIALLY_VERIFIED_NEEDS_REVIEW",
+      "existing_metadata": {
+        "title": "Electronic Devices & Circuit Theory",
+        "author": "R. L. Boylestad; Louis Nashelsky",
+        "publisher": "Pearson Education",
+        "catalog_edition": null,
+        "catalog_year": "2021",
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Electronic Devices and Circuit Theory",
+        "author": "Robert L. Boylestad; Louis Nashelsky",
+        "publisher": "Pearson Education India",
+        "catalog_edition": "11th Edition",
+        "catalog_year": "Unverified (DB says 2021; Pearson India 11th Ed. copyright/release is 2015, reprinted later)",
+        "isbn_10": null,
+        "isbn_13": "Unverified (Pearson India 11th Ed.: 9789332542600; US 11th Ed.: 9780132622264)",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["pearsoned.co.in", "google.com", "atlanticbooks.com"],
+      "field_sources": {
+        "official_pearson_india_11e": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVoQRFXovqM7-b28HAg6uSKMC_YSQrv3gkSpBzh3omRDeCD2V9iYMPFemj9uVV7AiQJKaxjOPKxacWaOfbEVf1Z3MMkT6hXN7_OVxdk34kOod-icqbUj-pZx1Mvj7MTJ1CTh5xfYutLK9POfoUOCglz8zRUoVKI4oKMDhOlBhMmkyIuYMOxymzQOl3UJi6puYG9ZRyzZNwu7RuNi10O83MM3KkL5TOmTFC"
+      },
+      "uncertainty_and_conflict_notes": "YEAR / REGIONAL CONFLICT: No distinct 2021 authored edition exists; 11th Ed. is Pearson's standard edition (2015 India release, 2012/2013 US release, reprinted in 2021). Verify whether syllabus cited Pearson India 11th Ed. (9789332542600) or 9789332559059 before attaching ISBN."
+    },
+    {
+      "system_book_id": "LIB-BK-0060",
+      "book_id": 60,
+      "verification_status": "VERIFIED_HIGH",
+      "existing_metadata": {
+        "title": "Engineering Drawing",
+        "author": "N. D. Bhatt",
+        "publisher": "Charotar Publishing House",
+        "catalog_edition": null,
+        "catalog_year": "2016",
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Engineering Drawing (Plane and Solid Geometry)",
+        "author": "N. D. Bhatt",
+        "publisher": "Charotar Publishing House Pvt. Ltd.",
+        "catalog_edition": "53rd Edition",
+        "catalog_year": "2016",
+        "isbn_10": null,
+        "isbn_13": "9789380358963",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["iitrpr.ac.in", "bookforest.in", "sapnaonline.com"],
+      "field_sources": {
+        "iit_ropar_catalog": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaj10EsB7TUFZieuevrvTh1gk3PeNBvUCw2ur9ODIdAOs0QDzRUrGIRqbVSEad_naK3wbCtfUUhPMNLSJCTMugsNQJh9ScI5Ol7pFXvmgmDoHZ_3uhvnnqdRAa7OZZdhCvKaZgErwToCK3SNEIljBW98aw6Fc1qnJOipVYXe3MB-4=",
+        "53rd_edition_2016": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElwyBs9o82sZD5BEYbDjzkwahZINeFJbYWQANJiu6dWPYIuWNBYQbq7QHqIXRdYy2kT7FfzammIMnvdUwQk2InzWXvP7Pg74P1Dt4gw_V7QgnItHdzcflB0iyHOYuEvPfmGcecpf4EWmJDr780joUj2jSHZQ=="
+      },
+      "uncertainty_and_conflict_notes": "CHECKSUM CATCH: One bookseller listed '9380358963' as ISBN-10, which FAILED Mod-11 checksum validation. Only store ISBN-13 '9789380358963' (VALID). Note: co-authors V. M. Panchal and P. R. Ingle appear in revised printings."
+    },
+    {
+      "system_book_id": "LIB-BK-0068",
+      "book_id": 68,
+      "verification_status": "VERIFIED_HIGH",
+      "existing_metadata": {
+        "title": "Programming in C: A Practical Approach",
+        "author": "Ajay Mittal",
+        "publisher": "Pearson",
+        "catalog_edition": null,
+        "catalog_year": null,
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Programming in C: A Practical Approach",
+        "author": "Ajay Mittal",
+        "publisher": "Pearson Education India",
+        "catalog_edition": "1st Edition",
+        "catalog_year": "2010",
+        "isbn_10": "8131729346",
+        "isbn_13": "9788131729342",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified (summary retrieved; exact verbatim publisher synopsis not extracted directly)"
+      },
+      "source_domains": ["pearsoned.co.in", "sapnaonline.com", "google.co.in"],
+      "field_sources": {
+        "official_pearson_india": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLa_4bbTXhKCisK1Oa-mgDXJvvrela8tZiCU7Z7NhpDBe8Ey9Zqr0O8zAhKHSLAZMJKi1ul81kAicSTP-XXXSTkgPvtOWUfAJ6PNQkNQ8neSAHUOiniu0ur1yXLO8eeHI4ubj2uQVtSiveTpCQk0Ac8nQADcF1IAWGwlKyu77N1PjAPY1nb6A55FodS69eciQhFJyKtq0Ts-xn",
+        "isbn13_listing": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG2MTK45ewfPO0XwJLfrwvwfXtlv-mNpidh2gmFGUWFhap8f3u_tLuc_mPiICYT_xoC44x95533lC10w1pEHbkD-1gXOZDVRmCEyO818h6Hge9GSXJzFxWVQzKJInwxaPv8rl2tZZK5tMyIKJlC7In8xq2hWtpFjIsY9Z8M58erZaNJlZKy6hU8h7wjXnNLg1rLI6AJ6leEdXhC6aR"
+      },
+      "uncertainty_and_conflict_notes": "Official Pearson Education India page confirms title, author, 1st Edition, 2010, and valid ISBN-10/13. Clean exact match."
+    },
+    {
+      "system_book_id": "LIB-BK-0039",
+      "book_id": 39,
+      "verification_status": "PARTIALLY_VERIFIED_NEEDS_REVIEW",
+      "existing_metadata": {
+        "title": "Basic Civil and Mechanical Engineering",
+        "author": "G. Shanmugam; M. S. Palanisamy",
+        "publisher": "Tata McGraw Hill Publications (India) Pvt. Ltd.",
+        "catalog_edition": null,
+        "catalog_year": null,
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Basic Civil and Mechanical Engineering",
+        "author": "G. Shanmugam; M. S. Palanichamy",
+        "publisher": "McGraw Hill Education (India)",
+        "catalog_edition": "Unverified (1st Ed. 2018 pre-dates R23; 2nd Ed. 2024 post-dates R23)",
+        "catalog_year": "Unverified (1st Ed.: 2018; 2nd Ed.: 2024)",
+        "isbn_10": "Unverified (1st Ed. 2018 candidate: 9387572315)",
+        "isbn_13": "Unverified (1st Ed. 2018 candidate: 9789387572317)",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["sapnaonline.com", "slideshare.net", "srmap.edu.in"],
+      "field_sources": {
+        "1st_edition_2018": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZUyhyZHkpvr1BMlJpw_IAb_TTXrXSzFPNhPy1BqdN_guyRAtF_XT8txLtZGsQXC4QaudIgYOIXWArVkkUa9YWMKtvPgqsK-eU9RYV3LOlLPzCDeJHUprZRYTcf15EEvVksTvp790BPyTxqBndbA0VlYeBGqfM9IeN7U8r_M40Te08O1E0RSUSUjiJvmfdfmUghEUcaAWVQx4WtKtMfiGGVKMAkQFU3hzd",
+        "2nd_edition_2024": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR40r0rd8-8LuScTlaJrWJEVKHN4IevjUpbwBQSduh_E6nM2WEFVPVptivzAL9KjF39NOCL1w0XV9bx7n9zMSbPkmsMp4x3fPWvlue_KtIA-g4JOD9-C8yYEDvj0cmwCsDA2ijFo7yClenwznnPjPhI7wNuB9uAS_aAEx_G7ql9WXHhZiBbv7_J8lj5tADsCzhTXEwiuV-QZe1PEV14DI="
+      },
+      "uncertainty_and_conflict_notes": "AUTHOR SPELLING VARIANT ('Palanisamy' vs 'Palanichamy') AND MULTIPLE EDITIONS: 2nd Ed. (2024, 9789355329547) post-dates JNTUK R23 (2023), and an earlier printing (9789339224349) also exists. Exact edition unconfirmed."
+    },
+    {
+      "system_book_id": "LIB-BK-0040",
+      "book_id": 40,
+      "verification_status": "PARTIALLY_VERIFIED_NEEDS_REVIEW",
+      "existing_metadata": {
+        "title": "Thermal Engineering",
+        "author": "Mahesh M. Rathore",
+        "publisher": "Tata McGraw Hill Publications (India) Pvt. Ltd.",
+        "catalog_edition": null,
+        "catalog_year": null,
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Thermal Engineering",
+        "author": "Mahesh M. Rathore",
+        "publisher": "McGraw Hill Education (India) / Tata McGraw-Hill",
+        "catalog_edition": "Unverified (single-volume comprehensive edition 2010 vs. Vol. 1 variant)",
+        "catalog_year": "Unverified (first published 2010; reprints through 2018)",
+        "isbn_10": "Unverified (single-vol candidate: 0070681139)",
+        "isbn_13": "Unverified (single-vol candidate: 9780070681132)",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["sapnaonline.com", "bookchor.com", "meripustak.com"],
+      "field_sources": {
+        "single_volume_isbn": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7itgp5dAzFm_96diDULVGnqipqLsXLv4Bmw0LlFYh1_g00itO69frDI1Ab-B4BThK0ELXMF06GsByla2Rv9_LE66tHcTtugicQkv534QNJPkMdnuIdk3HaVrLktILH3gJ0FVYG6Bb1sEgDsMib1atRn2Hbqqcx2IM0Kh6l9Dn9pD1lRCbj5ll3sGpfho=",
+        "vol1_variant": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYmNximqegfw23HWhD_xVXkWecGWgiH60tucyD6L-KsddQpA0aU5L_GXVr0kIsC7_S3OgYncjIuU_LnRSlzbRRfJnpTGZyqCJY1CpCbLuFANz8FX5uyemB_ur1HkPOkdXKQ5YYI2cLX9-u6ntlwl7IjA=="
+      },
+      "uncertainty_and_conflict_notes": "Syllabus leaves edition and year NULL. Both a comprehensive single-volume edition (9780070681132, 2010) and a Vol. 1 listing (9789353160838) exist. Confirm before assigning ISBN."
+    },
+    {
+      "system_book_id": "LIB-BK-0042",
+      "book_id": 42,
+      "verification_status": "PARTIALLY_VERIFIED_NEEDS_REVIEW",
+      "existing_metadata": {
+        "title": "Robotics, Volume I",
+        "author": "Appuu Kuttan K. K.",
+        "publisher": "I. K. International Publishing House Pvt. Ltd.",
+        "catalog_edition": null,
+        "catalog_year": null,
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Robotics",
+        "author": "K. K. Appuu Kuttan",
+        "publisher": "I. K. International Publishing House",
+        "catalog_edition": "Unverified (1st Ed. 2012/2013/2015 reprints vs. 2019 edition)",
+        "catalog_year": "Unverified (candidates: 2012 vs. 2019)",
+        "isbn_10": "Unverified (1st Ed. candidate: 8189866389)",
+        "isbn_13": "Unverified (1st Ed.: 9788189866389; 2019 Ed.: 9789389583281)",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["sapnaonline.com", "vit.ac.in", "trident.ac.in", "dokumen.pub"],
+      "field_sources": {
+        "1st_ed_isbn13": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoAX-kPvd5v5tL-w4o8wnk3nPy3_QXq5mmbGuwLxlU0L8PUnYBzhaaRzisDxQts_FZJdlo8swdbWeoaXHVbt0r9zXEuqy9GCR0APdIKyCRkIGA_C6H8e6t2jVVSBkKS-CYU_2E3q0Fr3W6uSWdZBun_oVzZQBpABxzsbHmub4eav4=",
+        "2019_edition": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUJIeUTkhYldC1YWhFNmDTLCaaYbF5r9AywWK8Wf0chmoY6c8JBMhJ-xc9jTwuCIxvYAP9n3Gwfn03tCwSLtiAwl7diIWAweX5WGGL54oiSNL5IYIXDi88tCV_Z2dEvGQ"
+      },
+      "uncertainty_and_conflict_notes": "TITLE & EDITION UNCERTAINTY: Published as standalone 'Robotics' (some syllabi add 'Volume I'). Two editions exist (9788189866389, 2012; 9789389583281, 2019). Syllabus leaves edition and year NULL."
+    },
+    {
+      "system_book_id": "LIB-BK-0003",
+      "book_id": 3,
+      "verification_status": "PARTIALLY_VERIFIED_NEEDS_REVIEW",
+      "existing_metadata": {
+        "title": "Academic Writing: A Handbook for International Students",
+        "author": "Stephen Bailey",
+        "publisher": "Routledge",
+        "catalog_edition": null,
+        "catalog_year": "2014",
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Academic Writing: A Handbook for International Students",
+        "author": "Stephen Bailey",
+        "publisher": "Routledge (Taylor & Francis Group)",
+        "catalog_edition": "4th Edition",
+        "catalog_year": "2014 (listed as 2014 / 2015 depending on region)",
+        "isbn_10": "1138778508 (paperback)",
+        "isbn_13": "9781138778504 (paperback); 9781138778498 (hardback); 9781315768960 (eBook)",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified (summary retrieved; exact verbatim publisher synopsis not extracted directly)"
+      },
+      "source_domains": ["abebooks.com", "google.co.ls", "universitaspgridelta.ac.id"],
+      "field_sources": {
+        "paperback_hardback_isbn": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_MhdlkO_AJSTs_ghQw_BejBFfjqQZ_cypxxkupYLjSi28Zy74py4S7swJX1KnTvkIcc6ezvGmypTIbchtHmVQRhF39Wo9g_bla3oObhbt5b7iwCmiXiurUsypBhh-oqTLVYsYcrFAAH1d1T6dDwlWamcKGEKGichzmOI89xUcVPLgBwlK_S92SWocFfYE2rZ_kwpSseEYQbjcBjY=",
+        "ebook_isbn": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG16DSdna0M2yvZzrTPweHZQuiLbuBTOCrQXxOCa9bnbWslpko7phQmHhBfrXyOJBY0HnlrSt7LWAW8UwiuvUvI4_5oMWhCf-rqnKd4jmePrEtuIo-j-kehY1gqOuxQ8dHxtFw2vznjR_8xdjcQgxJ4NgDTKaBahHjtiSpc4O_XFYNcF2Zw8OkjcKLQrUAInxvJSGuSf5biMpSNMG3Pky7tdNhzfF96aMvYDCbrIplisY4TYMxcbiPxBXmrzEp97zaRxsYY0yp1QAZm-Ijp5_rJvOTtEnZgjBS6Npxva0DtAIu1L3KcKEL8T2m7WShIavr6fQrUDw=="
+      },
+      "uncertainty_and_conflict_notes": "FORMAT SELECTION: 4th Ed. (2014/2015) matches existing DB year 2014. Direct routledge.com product page was not returned. Three valid format ISBNs exist (paperback 9781138778504 preferred if approved)."
+    },
+    {
+      "system_book_id": "LIB-BK-0005",
+      "book_id": 5,
+      "verification_status": "PARTIALLY_VERIFIED_NEEDS_REVIEW",
+      "existing_metadata": {
+        "title": "Word Power Made Easy: The Complete Handbook for Building a Superior Vocabulary",
+        "author": "Norman Lewis",
+        "publisher": "Anchor",
+        "catalog_edition": null,
+        "catalog_year": "2014",
+        "isbn": null,
+        "description": null
+      },
+      "proposed_verified_metadata": {
+        "title": "Word Power Made Easy: The Complete Handbook for Building a Superior Vocabulary",
+        "author": "Norman Lewis",
+        "publisher": "Anchor Books (Penguin Random House)",
+        "catalog_edition": "First Anchor eBook Edition (March 2014); print edition ISBN unverified",
+        "catalog_year": "2014",
+        "isbn_10": null,
+        "isbn_13": "9780307817495 (Anchor eBook, VALID); print ISBN Unverified",
+        "isbn_checksum_valid": true,
+        "description": null,
+        "description_status": "Unverified"
+      },
+      "source_domains": ["penguin.co.in", "toprankers.net.in", "twirpx.com"],
+      "field_sources": {
+        "official_penguin_india": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXb2Pyiz6iy1Q5bTG1SKeh-VEjI1kaaMW4l50Quu_26ptl4su5pDMVUtG3h0WW8QccWdQCLoAMaylKLawZvxf0oeIDFi8gchdKRB-TugipnWpF0F-Bw9W9CbYHhc_SETZDWcAaDcANwyJx",
+        "anchor_2014_ebook": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEJd5uwBxSV1FOa5c-eRToSM_CI6iyPajl-U5heLTBbluuKbz9lz3DPLzj7ICMvyTfGZ0wD-4xpOSCjzBvFsp69eNMqrHsWxsumkRas7tyzgVYH6t12XVXrA6OdVgbG-5L-WtETB0x1fLGjR2ix4HCcGnCCABgb6jYDEk7fIpgkEuYzn9phoXQT_JC3F0EXTiAxDlguXJSVlBi_atcEAOrCsCa0JlpIk="
+      },
+      "uncertainty_and_conflict_notes": "CHECKSUM CATCH: A search summary cited '9781101873852' as an Anchor print ISBN, which FAILED EAN-13 checksum validation and was REJECTED. Only '9780307817495' (2014 Anchor eBook) passed checksum validation. Confirm whether the syllabus intends the eBook or paperback print edition before Stage 2."
+    }
+  ]
+}
